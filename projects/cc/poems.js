@@ -35,15 +35,22 @@ const FORMS={
   return Array.from({length:n},(_,k)=>turns.includes(k)?full.length>7?full:s:rest)}
 };
 const where=c=>[c.show,c.ep,!c.ep&&c.y].filter(Boolean).join(', ');
-// want: '' for any form, or a, r, h. about: a key of ABOUT. on: a word to repeat.
+// want: '' for any form, or a, r, h. about: a key of ABOUT. on: a word the poem must hold.
 function compose(want='',about='Anything',on=''){
  const keep=held.size>0&&!on;
- if(on){held.clear();form='r';word=on}
+ const has=c=>words(c.t).includes(on);let slots;
+ if(on){held.clear();
+  // Any structure with room for the word, but never the same one three times running.
+  const can=['r',...'ah'].filter(f=>f==='r'||FORMS[f](plain,5).some(s=>s.some(has))),free=can.filter(f=>!(last[0]===f&&last[1]===f)),from=free.length?free:can;
+  form=from[Math.random()*from.length|0];last=[form,...last].slice(0,2);if(form==='r')word=on}
  else if(!keep||(want&&want!==form)){let f=want;if(!f)do f='arh'[Math.random()*3|0];while(last[0]===f&&last[1]===f);form=f;last=[f,...last].slice(0,2)}
  const same=keep&&poem.length&&(form==='h'?poem.length===3:poem.length>3);if(keep&&!same)held.clear();
  const n=form==='h'?3:same?poem.length:5+(Math.random()*3|0),re=ABOUT[about];
- let slots=FORMS[form](re?plain.filter(c=>re.test(c.t)):plain,n,!!on||(same&&!!word));
+ slots=FORMS[form](re?plain.filter(c=>re.test(c.t)):plain,n,!!on||(same&&!!word));
  if(slots.some(s=>s.length<4)){const wide=FORMS[form](plain,n,true);slots=slots.map((s,k)=>s.length<4?wide[k]:s)}
+ if(on&&form!=='r'){ // one line, wherever it fits, holds the word; the others leave it alone
+  const fits=slots.map((s,k)=>s.some(has)?k:-1).filter(k=>k>=0),at=fits[Math.random()*fits.length|0];
+  slots=slots.map((s,k)=>s.filter(c=>has(c)===(k===at)))}
  const used=new Set(held),heads=new Set([...held].map(c=>c.t.split(' ')[0])),old=poem;
  const said=new Set(form==='r'?[stem(word)]:[]),fresh=c=>form!=='r'||!words(c.t).some(w=>w!==word&&!DULL.has(w)&&said.has(stem(w)));
  poem=slots.map((s,k)=>{if(old[k]&&held.has(old[k]))return old[k];let c;
