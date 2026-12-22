@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>[Atmospheric poetry]</title>
+<meta name="description" content="Verses made from everything on television except the talking.">
+<meta property="og:title" content="[Atmospheric poetry]">
+<meta property="og:description" content="Verses made from everything on television except the talking.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.alexislloyd.com/projects/cc/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -162 1039 1039'%3E%3Cpath fill='%231d1d1b' fill-rule='evenodd' d='M666 713C805 708 882 701 928 688C953 682 980 665 992 649C1028 601 1039 533 1039 358C1039 187 1028 118 995 70C981 50 954 34 923 26C856 10 726 2 524 2C280 2 129 14 87 37C64 50 52 60 44 72C13 119 3 189 3 358C3 494 9 565 27 609C34 629 48 652 57 659C63 664 84 677 92 680C127 697 228 708 387 713C408 714 429 714 436 714C459 715 640 714 666 713ZM282 642C281 642 275 642 270 641C178 629 112 557 94 445C88 414 87 361 90 332C107 177 202 89 330 108C428 123 484 192 496 308L497 314L434 314L370 314L370 310C362 257 340 233 301 231C258 230 234 261 224 331C222 349 222 410 224 429C233 490 257 518 302 518C340 518 362 492 371 436L371 432L435 432L500 432L499 435C499 437 499 443 498 448C484 556 421 630 331 641C321 643 289 643 282 642ZM726 642C623 633 552 555 537 434C512 248 600 106 738 106C856 106 928 177 941 309L942 314L878 314L815 314L815 312C814 311 814 306 813 301C807 258 780 231 742 231C702 231 677 265 669 334C667 348 667 412 669 426C677 489 701 518 747 518C777 518 797 502 808 468C811 459 815 442 815 438C815 432 810 432 880 432L945 432L943 444C928 576 844 653 726 642Z'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip}
+main button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid #0b7a4f;outline-offset:3px}
+
+body{background:light-dark(#f8f8f5,#1d1d1b)}
+#garden{--ink:light-dark(#1d1d1b,#f8f8f5);--soft:light-dark(#5f615d,#b4b5af);--green:light-dark(#0b7a4f,#63c79b);color:var(--ink);font:500 21px/1.5 Cormorant,Georgia,serif;max-width:940px;margin:auto;padding:clamp(28px,5vw,60px) clamp(20px,5vw,48px) 56px}
+#garden header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(12px,2vw,20px);align-items:center}
+#garden header svg{height:clamp(34px,6.4vw,54px);width:auto;fill:currentColor;display:block}
+#garden h1{font:500 clamp(31px,6.6vw,56px)/1.05 Cormorant,Georgia,serif;letter-spacing:-.01em;margin:0}
+#garden h1 i{font-style:normal;color:var(--soft)}
+#garden .sub{font-style:italic;font-size:clamp(21px,3vw,26px);line-height:1.25;color:var(--soft);margin:12px 0 0;text-wrap:balance}
+#garden .intro{max-width:31em;margin:26px 0 0;text-wrap:pretty}
+#garden .trail{margin:36px 0 22px;color:var(--soft);font-style:italic;min-height:1.5em}
+#garden .trail button{font-style:normal}
+#garden ol{list-style:none;margin:0;padding:0}
+#garden ol li{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:0 32px;align-items:baseline;padding:7px 0}
+#garden .v{font-size:clamp(25px,4vw,34px);line-height:1.3;padding-left:calc(var(--in)*clamp(14px,6vw,72px))}
+#garden .v i{font-style:normal;color:var(--soft)}
+#garden .w,#garden .lk{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+#garden .w:hover,#garden .lk:hover{text-decoration-thickness:2px}
+#garden .w.seen::after{content:"°";color:var(--soft);display:inline-block}
+#garden .m{font-size:17px;line-height:1.35;font-style:italic;color:var(--soft)}
+#garden .acts{margin:30px 0 0}
+#garden .acts .lk,#garden .trail .lk{min-height:40px}
+#garden .sw{color:inherit;text-decoration:underline dotted 1.5px var(--green);text-underline-offset:.2em}
+#garden section{border-top:1px solid light-dark(#d5d5cf,#444440);margin-top:48px;padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
+#garden h2{font:italic 500 25px/1.2 Cormorant,Georgia,serif;margin:0 0 8px}#garden section p{margin:0 0 10px;font-size:19px;text-wrap:pretty}
+#garden dl{margin:0;font-size:19px}#garden dt{color:var(--soft);font-style:italic}#garden dd{margin:0 0 8px}
+@media(max-width:680px){#garden ol li,#garden section{grid-template-columns:minmax(0,1fr)}#garden .m{padding-left:calc(var(--in)*14px)}}
+a{color:inherit}
+</style></head><body>
+<main id="garden">
+<header><svg viewBox="0 0 1039 714" role="img" aria-label="Closed captioned"><path fill-rule="evenodd" d="M666 713C805 708 882 701 928 688C953 682 980 665 992 649C1028 601 1039 533 1039 358C1039 187 1028 118 995 70C981 50 954 34 923 26C856 10 726 2 524 2C280 2 129 14 87 37C64 50 52 60 44 72C13 119 3 189 3 358C3 494 9 565 27 609C34 629 48 652 57 659C63 664 84 677 92 680C127 697 228 708 387 713C408 714 429 714 436 714C459 715 640 714 666 713ZM282 642C281 642 275 642 270 641C178 629 112 557 94 445C88 414 87 361 90 332C107 177 202 89 330 108C428 123 484 192 496 308L497 314L434 314L370 314L370 310C362 257 340 233 301 231C258 230 234 261 224 331C222 349 222 410 224 429C233 490 257 518 302 518C340 518 362 492 371 436L371 432L435 432L500 432L499 435C499 437 499 443 498 448C484 556 421 630 331 641C321 643 289 643 282 642ZM726 642C623 633 552 555 537 434C512 248 600 106 738 106C856 106 928 177 941 309L942 314L878 314L815 314L815 312C814 311 814 306 813 301C807 258 780 231 742 231C702 231 677 265 669 334C667 348 667 412 669 426C677 489 701 518 747 518C777 518 797 502 808 468C811 459 815 442 815 438C815 432 810 432 880 432L945 432L943 444C928 576 844 653 726 642Z"/></svg><h1><i>[</i>Atmospheric poetry<i>]</i></h1></header>
+<p class="sub">Verses made from everything on television except the talking</p>
+<p class="intro">Nobody wrote these lines as poems. Someone watched television and typed out what they heard, for people who couldn’t hear it: <button class="sw" id="g-sw" title="Press for another">a door</button>. Every green word generates a new poem.</p>
+<p class="trail" id="g-trail"></p>
+<ol id="g-poem" aria-live="polite"></ol>
+<p class="acts"><button class="lk" id="g-go">Wander somewhere else</button> &ensp; <button class="lk" id="g-copy">Copy this poem</button></p>
+<section>
+<div><h2>How it’s made</h2><p id="g-count"></p>
+<p>The poems use one of three structures. An arc begins, builds and fades. A repetition stays with one word. A haiku counts its syllables, and sometimes the dictionary counts them differently than you would.</p></div>
+<div><h2>Colophon</h2><p>Set in Cormorant, by Christian Thalmann.</p>
+<p>Captions from <a class="lk" href="https://www.opensubtitles.org/">OpenSubtitles</a> by way of <a class="lk" href="https://opus.nlpl.eu/">OPUS</a> (Lison and Tiedemann, 2016). Episode details courtesy of <a class="lk" href="https://www.imdb.com">IMDb</a>, used with permission.</p></div>
+</section>
+</main>
+<script src="poems.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const indent=(k,n)=>form==='a'?Math.sin(Math.PI*k/(n-1||1)):form==='h'?k*.5:0;
+let trail=[];const seen=new Set;
+function garden(){
+ const t=$('g-trail');t.replaceChildren();
+ if(!trail.length)t.append(form==='r'&&word?`A repetition on “${word}”.`:form==='h'?'A haiku.':form==='a'?'An arc.':'A repetition.');
+ else{t.append('You came by way of ');trail.slice(-6).forEach((w,k,a)=>{const b=el('button','lk',w);b.onclick=()=>visit(w,true);t.append(b,k<a.length-1?' → ':'.')})}
+ $('g-poem').replaceChildren(...poem.map((c,k)=>{const li=el('li'),v=el('div','v');li.style.setProperty('--in',indent(k,poem.length).toFixed(2));v.append(el('i','','['));
+  for(const p of c.t.split(/([a-z']{3,})/)){if(p&&byWord.get(p)>=8&&p!==(form==='r'?word:'')&&/^[a-z']+$/.test(p)){const b=el('button','w'+(seen.has(p)?' seen':''),p);b.title=`${byWord.get(p)} captions share this word`;b.onclick=()=>visit(p);v.append(b)}else if(p)v.append(p)}
+  v.append(el('i','',']'));li.append(v,el('div','m',where(c)));return li}));
+}
+function visit(w,back){if(back)trail=trail.slice(0,trail.lastIndexOf(w)+1);else{if(trail.at(-1)!==w)trail.push(w)}seen.add(w);compose('','Anything',w);show();
+ $('g-trail').scrollIntoView({block:'nearest'})}
+// Every poem has its own address: #p-, the form, then an id for each line.
+const id=t=>{let h=2166136261;for(const c of t)h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(36)},byId=new Map;
+function show(){garden();history.replaceState(null,'','#p-'+form+'-'+poem.map(c=>id(c.t)).join('-'))}
+function fromLink(){const m=location.hash.match(/^#p-([arh])-([a-z0-9-]+)$/),p=m?m[2].split('-').map(i=>byId.get(i)).filter(Boolean).slice(0,12):[];if(!p.length)return false;
+ form=m[1];poem=p;word=form==='r'?words(p[0].t).find(w=>!DULL.has(w)&&p.every(c=>words(c.t).includes(w)))||'':'';trail=[];garden();return true}
+addEventListener('hashchange',fromLink);
+$('g-go').onclick=()=>{trail=[];compose();show()};
+async function copy(b,text){const was=b.dataset.t??=b.textContent;try{await navigator.clipboard.writeText(text);b.textContent='Copied'}catch{b.textContent='Copying was blocked'}setTimeout(()=>b.textContent=was,1600)}
+$('g-copy').onclick=e=>copy(e.target,poem.map(c=>`[${c.t}]`).join('\n'));
+const SW=['a door','rain on a window','someone laughing in another room','a phone that keeps ringing','music, getting louder','a dog, far off','nothing, for a moment'];let sw=0;
+$('g-sw').onclick=e=>e.target.textContent=SW[sw=(sw+1)%SW.length];
+fetch('captions.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{ready(d);for(const c of d)if(!byId.has(id(c.t)))byId.set(id(c.t),c);
+ const shows=new Set(all.map(c=>c.show)).size,f=n=>n.toLocaleString('en-US');
+ $('g-count').textContent=`There are ${f(all.length)} captions here, from ${f(shows)} shows. Each one keeps a note of where it was heard.`;
+ if(!fromLink()){compose();show()}
+}).catch(()=>{$('g-trail').textContent='The captions did not load. Reload to try again.'});
+}
+</script></body></html>
