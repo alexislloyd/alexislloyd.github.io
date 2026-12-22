@@ -31,7 +31,7 @@ body{background:light-dark(#f8f8f5,#1d1d1b)}
 #garden h1 i{font-style:normal;color:var(--soft)}
 #garden .sub{font-style:italic;font-size:clamp(21px,3vw,26px);line-height:1.25;color:var(--soft);margin:12px 0 0;text-wrap:balance}
 #garden .intro{max-width:31em;margin:26px 0 0;text-wrap:pretty}
-#garden .trail{margin:40px 0 20px;color:var(--soft);font-style:italic;min-height:1.5em}
+#garden .trail{margin:40px 0 6px;color:var(--soft);font-style:italic;min-height:1.5em}
 #garden .trail button{font-style:normal}
 #garden ol{list-style:none;margin:0;padding:0}
 #garden ol li{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:0 32px;align-items:baseline;padding:7px 0}
@@ -44,14 +44,14 @@ body{background:light-dark(#f8f8f5,#1d1d1b)}
 #garden .orn{display:flex;align-items:center;gap:20px;color:var(--green);font:26px/1 "Noto Sans Symbols 2","Apple Symbols","Segoe UI Symbol",serif;margin:0}
 #garden .orn::before,#garden .orn::after{content:"";flex:1;border-top:1px solid light-dark(#c4c4bd,#55554f)}
 #garden #g-poem{padding:clamp(26px,4vw,42px) 0}
-#garden .acts{margin:26px 0 0}
+#garden .acts{margin:0 0 18px}
 #garden #g-src{display:none;margin:22px 0 0;font-size:17px;line-height:1.45;font-style:italic;color:var(--soft);text-wrap:pretty}
 #garden .acts .lk,#garden .trail .lk{min-height:40px}
 #garden .sw{color:inherit;text-decoration:underline dotted 1.5px var(--green);text-underline-offset:.2em}
-#garden section{border-top:1px solid light-dark(#d5d5cf,#444440);margin-top:48px;padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
+#garden section{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
 #garden h2{font:italic 500 25px/1.2 Cormorant,Georgia,serif;margin:0 0 8px}#garden section p{margin:0 0 10px;font-size:19px;text-wrap:pretty}
 #garden dl{margin:0;font-size:19px}#garden dt{color:var(--soft);font-style:italic}#garden dd{margin:0 0 8px}
-@media(max-width:680px){#garden ol li,#garden section{grid-template-columns:minmax(0,1fr)}#garden .m{display:none}#garden #g-src{display:block}}
+@media(max-width:680px){#garden ol li,#garden section{grid-template-columns:minmax(0,1fr)}#garden .m{display:none}#garden #g-src{display:block}#garden section{border-top:1px solid light-dark(#d5d5cf,#444440);margin-top:40px;padding-top:24px}}
 a{color:inherit}
 </style></head><body>
 <main id="garden">
@@ -59,10 +59,10 @@ a{color:inherit}
 <p class="sub">Verses made from everything on television except the talking</p>
 <p class="intro">Nobody wrote these lines as poems. Someone watched television and typed out what they heard, for people who couldn’t hear it: <button class="sw" id="g-sw" title="Press for another">a door</button>. Every green word generates a new poem.</p>
 <p class="trail" id="g-trail"></p>
+<p class="acts"><button class="lk" id="g-go">Wander somewhere else</button> &ensp; <button class="lk" id="g-copy">Copy this poem</button></p>
 <p class="orn" aria-hidden="true">☙</p>
 <ol id="g-poem" aria-live="polite"></ol>
 <p class="orn" aria-hidden="true">❧</p>
-<p class="acts"><button class="lk" id="g-go">Wander somewhere else</button> &ensp; <button class="lk" id="g-copy">Copy this poem</button></p>
 <p id="g-src"></p>
 <section>
 <div><h2>How it’s made</h2><p id="g-count"></p>
