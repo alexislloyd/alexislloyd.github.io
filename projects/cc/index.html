@@ -66,7 +66,7 @@ a{color:inherit}
 <p id="g-src"></p>
 <section>
 <div><h2>How it’s made</h2><p id="g-count"></p>
-<p>The poems use one of three structures. An arc begins, builds and fades. A repetition stays with one word. A haiku counts its syllables, and sometimes the dictionary counts them differently than you would.</p></div>
+<p>The poems use one of three structures. An arc begins, builds and fades. A repetition keeps coming back to one word. A haiku counts its syllables, and sometimes the dictionary counts them differently than you would.</p></div>
 <div><h2>Colophon</h2><p>Set in Cormorant, by Christian Thalmann.</p>
 <p>Captions from <a class="lk" href="https://www.opensubtitles.org/">OpenSubtitles</a> by way of <a class="lk" href="https://opus.nlpl.eu/">OPUS</a> (Lison and Tiedemann, 2016). Episode details courtesy of <a class="lk" href="https://www.imdb.com">IMDb</a>, used with permission.</p></div>
 </section>
@@ -94,7 +94,7 @@ function visit(w,back){if(back)trail=trail.slice(0,trail.lastIndexOf(w)+1);else{
 const id=t=>{let h=2166136261;for(const c of t)h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(36)},byId=new Map;
 function show(){garden();history.replaceState(null,'','#p-'+form+'-'+poem.map(c=>id(c.t)).join('-'))}
 function fromLink(){const m=location.hash.match(/^#p-([arh])-([a-z0-9-]+)$/),p=m?m[2].split('-').map(i=>byId.get(i)).filter(Boolean).slice(0,12):[];if(!p.length)return false;
- form=m[1];poem=p;word=form==='r'?words(p[0].t).find(w=>!DULL.has(w)&&p.every(c=>words(c.t).includes(w)))||'':'';trail=[];garden();return true}
+ form=m[1];poem=p;word=form==='r'?words(p[0].t).find(w=>!DULL.has(w)&&words(p.at(-1).t).includes(w))||'':'';trail=[];garden();return true}
 addEventListener('hashchange',fromLink);
 $('g-go').onclick=()=>{trail=[];compose();show()};
 async function copy(b,text){const was=b.dataset.t??=b.textContent;try{await navigator.clipboard.writeText(text);b.textContent='Copied'}catch{b.textContent='Copying was blocked'}setTimeout(()=>b.textContent=was,1600)}
