@@ -65,10 +65,10 @@ a{color:inherit}
 <p class="orn" aria-hidden="true">❧</p>
 <p id="g-src"></p>
 <section>
-<div><h2>How it’s made</h2><p id="g-count"></p>
-<p>The poems use one of three structures. An arc begins, builds and fades. A repetition keeps coming back to one word. A haiku counts its syllables, and sometimes the dictionary counts them differently than you would.</p></div>
+<div><h2>About this project</h2><p>I’ve always been struck by non-dialogue captions — how evocative, poetic, and sometimes strange they can be. This project uses a corpus of 37,590 such excerpts from 1,122 television shows. They are then assembled using one of a few different poetic approaches: An arc begins, builds, and fades. A repetition returns to a word or phrase as a theme throughout. And a haiku uses syllables, rather than concepts, as its creative scaffolding.</p></div>
 <div><h2>Colophon</h2><p>Set in Cormorant, by Christian Thalmann.</p>
-<p>Captions from <a class="lk" href="https://www.opensubtitles.org/">OpenSubtitles</a> by way of <a class="lk" href="https://opus.nlpl.eu/">OPUS</a> (Lison and Tiedemann, 2016). Episode details courtesy of <a class="lk" href="https://www.imdb.com">IMDb</a>, used with permission.</p></div>
+<p>Captions from <a class="lk" href="https://www.opensubtitles.org/">OpenSubtitles</a> by way of <a class="lk" href="https://opus.nlpl.eu/">OPUS</a> (Lison and Tiedemann, 2016). Episode details courtesy of <a class="lk" href="https://www.imdb.com">IMDb</a>, used with permission.</p>
+<p>Created by <a class="lk" href="https://www.alexislloyd.com">Alexis Lloyd</a></p></div>
 </section>
 </main>
 <script src="poems.js"></script>
@@ -102,8 +102,6 @@ $('g-copy').onclick=e=>copy(e.target,poem.map(c=>`[${c.t}]`).join('\n'));
 const SW=['a door','rain on a window','someone laughing in another room','a phone that keeps ringing','music, getting louder','a dog, far off','nothing, for a moment'];let sw=0;
 $('g-sw').onclick=e=>e.target.textContent=SW[sw=(sw+1)%SW.length];
 fetch('captions.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{ready(d);for(const c of d)if(!byId.has(id(c.t)))byId.set(id(c.t),c);
- const shows=new Set(all.map(c=>c.show)).size,f=n=>n.toLocaleString('en-US');
- $('g-count').textContent=`There are ${f(all.length)} captions here, from ${f(shows)} shows. Each one keeps a note of where it was heard.`;
  if(!fromLink()){compose();show()}
 }).catch(()=>{$('g-trail').textContent='The captions did not load. Reload to try again.'});
 }
