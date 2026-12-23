@@ -44,13 +44,18 @@ body{background:light-dark(#f8f8f5,#1d1d1b)}
 #garden .orn{display:flex;align-items:center;gap:20px;color:var(--green);font:26px/1 "Noto Sans Symbols 2","Apple Symbols","Segoe UI Symbol",serif;margin:0}
 #garden .orn::before,#garden .orn::after{content:"";flex:1;border-top:1px solid light-dark(#c4c4bd,#55554f)}
 #garden #g-poem{padding:clamp(26px,4vw,42px) 0}
-#garden .acts{margin:0 0 18px}
+#garden .acts{display:flex;flex-wrap:wrap;gap:10px 12px;margin:10px 0 28px}
+#garden .btn{min-height:44px;padding:0 clamp(14px,4vw,22px) 2px;border:1.5px solid var(--green);border-radius:999px;color:var(--green);font-weight:600;line-height:1.2;text-align:center;white-space:nowrap}
+#garden .btn:hover{background:color-mix(in srgb,var(--green) 10%,transparent)}
+#garden .btn.main{background:var(--green);color:light-dark(#f8f8f5,#1d1d1b)}
+#garden .btn.main:hover{background:color-mix(in srgb,var(--green) 86%,var(--ink))}
 #garden #g-src{display:none;margin:22px 0 0;font-size:17px;line-height:1.45;font-style:italic;color:var(--soft);text-wrap:pretty}
-#garden .acts .lk,#garden .trail .lk{min-height:40px}
+#garden .trail .lk{min-height:40px}
 #garden .sw{color:inherit;text-decoration:underline dotted 1.5px var(--green);text-underline-offset:.2em}
 #garden section{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
 #garden h2{font:italic 500 25px/1.2 Cormorant,Georgia,serif;margin:0 0 8px}#garden section p{margin:0 0 10px;font-size:19px;text-wrap:pretty}
 #garden dl{margin:0;font-size:19px}#garden dt{color:var(--soft);font-style:italic}#garden dd{margin:0 0 8px}
+@media(max-width:430px){#garden .acts{gap:8px}#garden .btn{font-size:18px;padding:0 12px 2px}}
 @media(max-width:680px){#garden ol li,#garden section{grid-template-columns:minmax(0,1fr)}#garden .m{display:none}#garden #g-src{display:block}#garden section{border-top:1px solid light-dark(#d5d5cf,#444440);margin-top:40px;padding-top:24px}}
 a{color:inherit}
 </style></head><body>
@@ -59,7 +64,7 @@ a{color:inherit}
 <p class="sub">Verses made from everything on television except the talking</p>
 <p class="intro">Nobody wrote these lines as poems. Someone watched television and typed out what they heard, for people who couldn’t hear it: <button class="sw" id="g-sw" title="Press for another">a door</button>. Every green word generates a new poem.</p>
 <p class="trail" id="g-trail"></p>
-<p class="acts"><button class="lk" id="g-go">Create a new poem</button> &ensp; <button class="lk" id="g-copy">Copy this poem</button></p>
+<p class="acts"><button class="btn main" id="g-go">Create a new poem</button><button class="btn" id="g-copy">Copy this poem</button></p>
 <p class="orn" aria-hidden="true">☙</p>
 <ol id="g-poem" aria-live="polite"></ol>
 <p class="orn" aria-hidden="true">❧</p>
